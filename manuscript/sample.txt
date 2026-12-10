@@ -1,4 +1,0 @@
-0prologue.md
-1first-contact.md
-2information.md
-3democracy.md
